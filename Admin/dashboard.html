@@ -1,0 +1,194 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-EVSTQN3/azprG1Anm3QDgpJLIm9Nao0Yz1ztcQTwFspd3yD65VohhpuuCOmLASjC" crossorigin="anonymous">
+
+    <link rel="stylesheet" href="./css/dashboard.css">
+    <link rel="icon" type="image/x-icon" href="./picture/icon.png">
+
+    <link href='https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css' rel='stylesheet'>
+    
+    <title>CBIT4103 | Dashboard</title>
+</head>
+<body>
+    <section id="sidebar">
+        <a href="./dashboard.html" class="brand"><img src="./picture/logo.png" alt="Logo"></a>
+        <ul class="side-menu">
+            <li>
+                <a href="./dashboard.html" class="active">
+                    <i class='bx bx-tachometer icon'></i>
+                    Dashboard
+                </a>
+            </li>
+            <li>
+                <a href="./usermanage.html">
+                    <i class="bx bx-user icon"></i>
+                    User Management
+                </a>
+            </li>
+            <li>
+                <a href="./coursemanage.html">
+                    <i class="bx bx-book icon"></i>
+                    Course Management
+                </a>
+            </li>
+            <li>
+                <a href="./cms.html">
+                    <i class="bx bx-layout icon"></i>
+                    CMS Management
+                </a>
+            </li>
+            <li>
+                <a href="./a&r.html">
+                    <i class="bx bx-bar-chart-alt-2 icon"></i>
+                    Analytics & Reports
+                </a>
+            </li>
+        </ul>
+    </section>
+    <section id="content">
+        <nav>
+            <i class='bx bx-menu-alt-left toggle-sidebar'></i>
+            <div class="right-section">
+                <div class="profile">
+                    <img src="./picture/usericon.png" alt="Profile">
+                    <ul class="profile-link">
+                        <li><a href="registration/register.html"><i class='bx bx-user'></i>My Profile</a></li>
+                        <li><a href="../main.html"><i class='bx bxs-door-open'></i>Logout</a></li>
+                    </ul>
+                </div>
+            </div>
+        </nav>
+        <main>
+            <div class="welcome-banner mb-4">
+                <div class="welcome-text">
+                    <h1>Welcome back, Admin! 👋</h1>
+                    <p>Here is what's happening with your system today.</p>
+                </div>
+                <div class="time-widget">
+                    <div id="date" class="fw-bold"></div>
+                    <div id="time" class="text-primary fs-5"></div>
+                </div>
+            </div>
+
+            <div class="row g-4 mb-4">
+                <div class="col-md-3">
+                    <div class="dashboard-card kpi-card">
+                        <div class="icon-box bg-primary-light text-primary">
+                            <i class='bx bx-group'></i>
+                        </div>
+                        <div class="kpi-info">
+                            <h3>1,204</h3>
+                            <p>Total Users</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-3">
+                    <div class="dashboard-card kpi-card">
+                        <div class="icon-box bg-orange-light text-orange">
+                            <i class='bx bx-book-open'></i>
+                        </div>
+                        <div class="kpi-info">
+                            <h3>42</h3>
+                            <p>Active Courses</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-3">
+                    <div class="dashboard-card kpi-card">
+                        <div class="icon-box bg-blue-light text-blue">
+                            <i class='bx bx-dollar-circle'></i>
+                        </div>
+                        <div class="kpi-info">
+                            <h3>RM 12,450</h3>
+                            <p>Revenue</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-3">
+                    <div class="dashboard-card kpi-card">
+                        <div class="icon-box bg-red-light text-red">
+                            <i class='bx bx-error-circle'></i>
+                        </div>
+                        <div class="kpi-info">
+                            <h3>3</h3>
+                            <p>Pending Issues</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="row g-4">
+                <div class="col-md-8">
+                    <div class="dashboard-card h-100">
+                        <div class="d-flex justify-content-between align-items-center mb-4">
+                            <h4 class="m-0">Recent User Registrations</h4>
+                            <a href="./usermanage.html" class="text-primary text-decoration-none">View All</a>
+                        </div>
+                        <div class="table-responsive">
+                            <table class="table custom-table">
+                                <thead>
+                                    <tr>
+                                        <th>User</th>
+                                        <th>Email</th>
+                                        <th>Role</th>
+                                        <th>Join Date</th>
+                                    </tr>
+                                </thead>
+                                <tbody>
+                                    <tr>
+                                        <td><img src="./picture/usericon.png" class="table-avatar"> Alex Johnson</td>
+                                        <td>alex.j@cbbr.edu.my</td>
+                                        <td><span class="badge bg-primary-light text-primary rounded-pill">Learner</span></td>
+                                        <td>Oct 24, 2023</td>
+                                    </tr>
+                                    <tr>
+                                        <td><img src="./picture/usericon.png" class="table-avatar"> Sarah Smith</td>
+                                        <td>sarah.s@cbbr.edu.my</td>
+                                        <td><span class="badge bg-orange-light text-orange rounded-pill">Admin</span></td>
+                                        <td>Oct 24, 2023</td>
+                                    </tr>
+                                    <tr>
+                                        <td><img src="./picture/usericon.png" class="table-avatar"> Michael Lee</td>
+                                        <td>m.lee@cbbr.edu.my</td>
+                                        <td><span class="badge bg-primary-light text-primary rounded-pill">Learner</span></td>
+                                        <td>Oct 23, 2023</td>
+                                    </tr>
+                                    <tr>
+                                        <td><img src="./picture/usericon.png" class="table-avatar"> Emma Davis</td>
+                                        <td>emma.d@cbbr.edu.my</td>
+                                        <td><span class="badge bg-primary-light text-primary rounded-pill">Learner</span></td>
+                                        <td>Oct 22, 2023</td>
+                                    </tr>
+                                </tbody>
+                            </table>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-md-4">
+                    <div class="dashboard-card qr-generator h-100 d-flex flex-column justify-content-center align-items-center">
+                        <h4 class="mb-2 w-100 text-start">System Attendance</h4>
+                        <p class="text-muted w-100 text-start text-sm">Scan to check-in for today's session.</p>
+                        
+                        <div id="qrcode" class="p-3 bg-white rounded shadow-sm mb-3"></div>
+                        
+                        <div id="countdown" class="timer fw-bold mt-2"></div>
+                        
+                        <button class="btn btn-primary w-100 mt-4 py-2" style="background-color: var(--primary-color); border: none;">
+                            <i class='bx bx-refresh'></i> Generate New Code
+                        </button>
+                    </div>
+                </div>
+            </div>
+
+        </main>
+        </section>
+
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/qrcodejs/1.0.0/qrcode.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/js/bootstrap.bundle.min.js" integrity="sha384-MrcW6ZMFYlzcLA8Nl+NtUVF0sA7MsXsP1UyJoMp4YLEuNSfAP+JcXn/tWtIaxVXM" crossorigin="anonymous"></script>
+    <script src="./js/dashboard.js"></script>
+</body>
+</html>

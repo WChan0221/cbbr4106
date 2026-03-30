@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>CBIT4103 | Login Portal</title>
+  <link rel="icon" href="picture/icon.png">
+  <link rel="stylesheet" href="css/login.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+</head>
+<body>
+  
+<div class="container" id="login-container">
+  
+  <div class="form-box user">
+    <form id="learner-form" action="#">
+      <h1>Learner Portal</h1>
+
+      <div class="input-box">
+        <input type="text" placeholder="Username" aria-label="Learner Username" required>
+        <i class="fa-solid fa-user"></i>
+      </div>
+
+      <div class="input-box">
+        <input type="password" placeholder="Password" aria-label="Learner Password" required>
+        <i class="fa-solid fa-key"></i>
+      </div>
+
+      <button type="submit" class="btn">Login</button>
+    </form>
+  </div>
+   
+  <div class="form-box admin">
+    <form id="admin-form" action="#">
+      <h1>Administrator Portal</h1>
+
+      <div class="input-box">
+        <input type="text" placeholder="Username" aria-label="Administrator Username" required>
+        <i class="fa-solid fa-user"></i>
+      </div>
+
+      <div class="input-box">
+        <input type="password" placeholder="Password" aria-label="Administrator Password" required>
+        <i class="fa-solid fa-key"></i>
+      </div>
+
+      <button type="submit" class="btn">Login</button>
+    </form>
+  </div>
+
+  <div class="toggle-box">
+    
+    <div class="toggle-panel toggle-left">
+      <img src="picture/logo.png" alt="Portal Logo">
+      <br>
+      <h1>Welcome, Administrator</h1>
+      <p>Please log in to manage the system.</p>
+      <button class="btn user-btn" type="button">Switch to Learner Portal</button>
+    </div>
+
+    <div class="toggle-panel toggle-right">
+      <img src="picture/logo.png" alt="Portal Logo">
+      <br>
+      <h1>Welcome, Learner</h1>
+      <p>Access your courses and materials.</p>
+      <button class="btn admin-btn" type="button">Switch to Administrator Portal</button>
+    </div>
+    
+  </div>
+
+</div>
+
+<script src="js/login.js"></script>
+</body>
+</html>

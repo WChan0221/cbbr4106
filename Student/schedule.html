@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="./css/schedule.css">
+    <link rel="icon" type="image/x-icon" href="./picture/icon.png">
+    <link href='https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css' rel='stylesheet'>
+    <title>CBIT4103 | Schedule</title>
+</head>
+<body>
+    <section id="sidebar" >
+        <a href="./dashboard.html" class="brand"><img src="./picture/logo.png"></a>
+        <ul class="side-menu">
+            <li>
+                <a href="./dashboard.html">
+                    <i class='bx bx-tachometer icon'></i>
+                    Dashboard
+                </a>
+            </li>
+
+            <li class="divider" data-text="My Academic">My Academic</li>
+            
+            <li>
+                <a href="./courses.html">
+                    <i class="bx bx-book icon"></i>
+                    My Courses
+                </a>
+            </li>
+
+            <li><a href="./schedule.html" class="active">
+                    <i class="bx bx-book icon"></i>
+                    Schedule
+                </a>
+            </li>
+
+            <li><a href="./assignment.html">
+                <i class="bx bx-book icon"></i>
+                Assignments
+            </a>
+            </li>
+
+            <li class="divider" data-text="Resources">Resources</li>
+
+            <li><a href="./library.html">
+                <i class="bx bx-book icon"></i>
+                Library
+             </a>
+            </li>
+
+            <li><a href="./financial.html">
+                <i class="bx bx-book icon"></i>
+                Financial
+             </a>
+            </li>
+
+            <li class="divider" data-text="Community">Community</li>
+
+            
+
+            <li>
+                <a href="./helpdesk.html">
+                    <i class='bx bx-buildings icon'></i>
+                    Helpdesk/FAQ
+                </a>
+            </li>
+        </ul>
+    </section>
+
+    <section id="content">
+        <nav>
+            <i class='bx bx-menu-alt-left toggle-sidebar'></i>
+            <div class="right-section">
+                <div class="profile">
+                    <img src="./picture/usericon.png" alt="User">
+                    <ul class="profile-link">
+                        <li><a href="registration/register.html"><i class='bx bx-user'></i> Profile</a></li>
+                        <li><a href="../main.html"><i class='bx bxs-door-open'></i> Logout</a></li>
+                    </ul>
+                </div>
+            </div>
+        </nav>
+
+        <main>
+            <div class="container-fluid">
+                <h1 class="title">Courses Schedule</h1>
+                
+                <div class="mb-4">
+                    <p class="mb-0 text-muted" id="date"></p>
+                    <h4 id="time"></h4>
+                </div>
+
+                <div class="card w-100 shadow-sm">
+                    <div class="card-header">
+                        <ul class="nav nav-tabs card-header-tabs" id="courseTabs">
+                            <li class="nav-item">
+                                <a class="nav-link active" href="#" data-course="Python">Python</a>
+                            </li>
+                            <li class="nav-item">
+                                <a class="nav-link" href="#" data-course="Management">Management</a>
+                            </li>
+                            <li class="nav-item">
+                                <a class="nav-link" href="#" data-course="ComputerScience">Computer Science</a>
+                            </li>
+                        </ul>
+                    </div>
+                    <div class="card-body" id="scheduleContainer">
+                        <h5 class="card-title mb-4" id="currentCourseTitle">CBPY 4103 - Introduction to Python</h5>
+                        <div class="table-responsive">
+                            <table class="table table-hover align-middle">
+                                <thead class="table-light">
+                                    <tr>
+                                        <th>Details</th>
+                                        <th>Deadline/Date</th>
+                                        <th>Status</th>
+                                    </tr>
+                                </thead>
+                                <tbody id="scheduleTableBody">
+                                    </tbody>
+                            </table>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </main>
+    </section>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="./js/schedule.js"></script>
+</body>
+</html>

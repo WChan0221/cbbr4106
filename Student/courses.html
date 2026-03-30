@@ -1,0 +1,232 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-EVSTQN3/azprG1Anm3QDgpJLIm9Nao0Yz1ztcQTwFspd3yD65VohhpuuCOmLASjC" crossorigin="anonymous">
+
+    <link rel="stylesheet" href="./css/course.css">
+    <link rel="icon" type="image/x-icon" href="./picture/icon.png">
+
+    <link href='https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css' rel='stylesheet'>
+    
+    <title>My Courses</title>
+</head>
+<body>
+    <section id="sidebar">
+        <a href="./dashboard.html" class="brand"><img src="./picture/logo.png" alt="Logo"></a>
+        <ul class="side-menu">
+            <li>
+                <a href="./dashboard.html">
+                    <i class='bx bx-tachometer icon'></i>
+                    Dashboard
+                </a>
+            </li>
+
+            <li class="divider" data-text="My Academic">My Academic</li>
+            
+            <li>
+                <a href="./courses.html" class="active">
+                    <i class="bx bx-book icon"></i>
+                    My Courses
+                </a>
+            </li>
+            <li>
+                <a href="./schedule.html">
+                    <i class="bx bx-calendar icon"></i>
+                    Schedule
+                </a>
+            </li>
+            <li>
+                <a href="./assignment.html">
+                    <i class="bx bx-task icon"></i>
+                    Assignments
+                </a>
+            </li>
+
+            <li class="divider" data-text="Resources">Resources</li>
+            <li>
+                <a href="./library.html">
+                    <i class="bx bx-library icon"></i>
+                    Library
+                </a>
+            </li>
+            <li>
+                <a href="./financial.html">
+                    <i class="bx bx-credit-card icon"></i>
+                    Financial
+                </a>
+            </li>
+
+            <li class="divider" data-text="Community">Community</li>
+            <li>
+                <a href="./helpdesk.html">
+                    <i class='bx bx-buildings icon'></i>
+                    Helpdesk/FAQ
+                </a>
+            </li>
+        </ul>
+    </section>
+    <section id="content">
+        <nav>
+            <i class='bx bx-menu-alt-left toggle-sidebar'></i>
+            <div class="right-section">
+                <div class="profile">
+                    <img src="./picture/usericon.png" alt="User">
+                    <ul class="profile-link">
+                        <li><a href="registration/register.html"><i class='bx bx-user'></i>My Profile</a></li>
+                        <li><a href="../main.html"><i class='bx bxs-door-open'></i>Logout</a></li>
+                    </ul>
+                </div>
+            </div>
+        </nav>
+    
+        <main>
+            <h1 class="title">My Courses</h1>
+            
+
+            <div class="card mt-4 shadow-sm" style="width: 100% !important; max-width: 100% !important; border-radius: 20px;">
+                <div class="card-header bg-white">
+                    <ul class="nav nav-pills card-header-pills" id="courseTabs" role="tablist">
+                        <li class="nav-item" role="presentation">
+                            <button class="nav-link active" id="course1-tab" data-bs-toggle="pill" data-bs-target="#course1" type="button" role="tab">CBPY 4103</button>
+                        </li>
+                        <li class="nav-item" role="presentation">
+                            <button class="nav-link" id="course2-tab" data-bs-toggle="pill" data-bs-target="#course2" type="button" role="tab">CBIM 3214</button>
+                        </li>
+                        <li class="nav-item" role="presentation">
+                            <button class="nav-link" id="course3-tab" data-bs-toggle="pill" data-bs-target="#course3" type="button" role="tab">CBCS 4111</button>
+                        </li>
+                    </ul>
+                </div>
+                
+                <div class="card-body">
+                    <div class="tab-content" id="courseTabsContent">
+                        
+                        <div class="tab-pane fade show active" id="course1" role="tabpanel">
+                            <div class="card text-center border-0" style="width: 100% !important; max-width: 100% !important;">
+                                <div class="card-header bg-light">
+                                    <ul class="nav nav-tabs card-header-tabs" id="subTabs1" role="tablist">
+                                        <li class="nav-item"><button class="nav-link active" data-bs-toggle="tab" data-bs-target="#c1-announcement" type="button">Announcement</button></li>
+                                        <li class="nav-item"><button class="nav-link" data-bs-toggle="tab" data-bs-target="#c1-contents" type="button">Contents</button></li>
+                                        <li class="nav-item"><button class="nav-link" data-bs-toggle="tab" data-bs-target="#c1-assessment" type="button">Assessment info</button></li>
+                                        <li class="nav-item"><button class="nav-link" data-bs-toggle="tab" data-bs-target="#c1-forum" type="button">Forum</button></li>
+                                    </ul>
+                                </div>
+                                <div class="card-body tab-content text-start mt-3">
+                                    <div class="tab-pane fade show active" id="c1-announcement">
+                                        <h5><i class='bx bx-bell text-warning'></i> Latest Announcements</h5>
+                                        <div class="alert alert-info"><strong>Mar 25:</strong> Welcome to CBPY 4103! The first live tutorial session link has been posted.</div>
+                                        <div class="alert alert-secondary"><strong>Mar 20:</strong> Please ensure you have Python 3.10+ installed on your machines before Week 1.</div>
+                                    </div>
+                                    <div class="tab-pane fade" id="c1-contents">
+                                        <h5>Course Material</h5>
+                                        <ul class="list-group">
+                                            <li class="list-group-item d-flex justify-content-between align-items-center">Topic 1: Introduction to Python syntax <a href="#" class="btn btn-sm btn-primary">Download PDF</a></li>
+                                            <li class="list-group-item d-flex justify-content-between align-items-center">Topic 2: Data Structures & Algorithms <a href="#" class="btn btn-sm btn-primary">Download PDF</a></li>
+                                            <li class="list-group-item d-flex justify-content-between align-items-center">Topic 3: Object-Oriented Programming <span class="badge bg-secondary">Locked</span></li>
+                                        </ul>
+                                    </div>
+                                    <div class="tab-pane fade" id="c1-assessment">
+                                        <h5>Grade Breakdown</h5>
+                                        <ul>
+                                            <li><strong>Assignment 1 (20%):</strong> Due Week 4</li>
+                                            <li><strong>Midterm Exam (30%):</strong> Week 7</li>
+                                            <li><strong>Final Project (50%):</strong> Due Week 14</li>
+                                        </ul>
+                                    </div>
+                                    <div class="tab-pane fade" id="c1-forum">
+                                        <h5>Discussion Board</h5>
+                                        <p>Join the conversation! <a href="#">Click here to access the Module Forum</a>.</p>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="tab-pane fade" id="course2" role="tabpanel">
+                            <div class="card text-center border-0" style="width: 100% !important; max-width: 100% !important;">
+                                <div class="card-header bg-light">
+                                    <ul class="nav nav-tabs card-header-tabs" id="subTabs2" role="tablist">
+                                        <li class="nav-item"><button class="nav-link active" data-bs-toggle="tab" data-bs-target="#c2-announcement" type="button">Announcement</button></li>
+                                        <li class="nav-item"><button class="nav-link" data-bs-toggle="tab" data-bs-target="#c2-contents" type="button">Contents</button></li>
+                                        <li class="nav-item"><button class="nav-link" data-bs-toggle="tab" data-bs-target="#c2-assessment" type="button">Assessment info</button></li>
+                                        <li class="nav-item"><button class="nav-link" data-bs-toggle="tab" data-bs-target="#c2-forum" type="button">Forum</button></li>
+                                    </ul>
+                                </div>
+                                <div class="card-body tab-content text-start mt-3">
+                                    <div class="tab-pane fade show active" id="c2-announcement">
+                                        <h5><i class='bx bx-bell text-warning'></i> Latest Announcements</h5>
+                                        <div class="alert alert-info"><strong>Mar 28:</strong> Group project groupings have been finalized. Check the forum for your team members.</div>
+                                    </div>
+                                    <div class="tab-pane fade" id="c2-contents">
+                                        <h5>Course Material</h5>
+                                        <ul class="list-group">
+                                            <li class="list-group-item d-flex justify-content-between align-items-center">Topic 1: Fundamentals of Information Management <a href="#" class="btn btn-sm btn-primary">Download PDF</a></li>
+                                            <li class="list-group-item d-flex justify-content-between align-items-center">Topic 2: Database Systems & SQL <a href="#" class="btn btn-sm btn-primary">Download PDF</a></li>
+                                        </ul>
+                                    </div>
+                                    <div class="tab-pane fade" id="c2-assessment">
+                                        <h5>Grade Breakdown</h5>
+                                        <ul>
+                                            <li><strong>Quiz 1 (10%):</strong> Week 3</li>
+                                            <li><strong>Group Project (40%):</strong> Week 10</li>
+                                            <li><strong>Final Exam (50%):</strong> Exam Week</li>
+                                        </ul>
+                                    </div>
+                                    <div class="tab-pane fade" id="c2-forum">
+                                        <h5>Discussion Board</h5>
+                                        <p><a href="#">Find your Group Project team thread here.</a></p>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="tab-pane fade" id="course3" role="tabpanel">
+                            <div class="card text-center border-0" style="width: 100% !important; max-width: 100% !important;">
+                                <div class="card-header bg-light">
+                                    <ul class="nav nav-tabs card-header-tabs" id="subTabs3" role="tablist">
+                                        <li class="nav-item"><button class="nav-link active" data-bs-toggle="tab" data-bs-target="#c3-announcement" type="button">Announcement</button></li>
+                                        <li class="nav-item"><button class="nav-link" data-bs-toggle="tab" data-bs-target="#c3-contents" type="button">Contents</button></li>
+                                        <li class="nav-item"><button class="nav-link" data-bs-toggle="tab" data-bs-target="#c3-assessment" type="button">Assessment info</button></li>
+                                        <li class="nav-item"><button class="nav-link" data-bs-toggle="tab" data-bs-target="#c3-forum" type="button">Forum</button></li>
+                                    </ul>
+                                </div>
+                                <div class="card-body tab-content text-start mt-3">
+                                    <div class="tab-pane fade show active" id="c3-announcement">
+                                        <h5><i class='bx bx-bell text-warning'></i> Latest Announcements</h5>
+                                        <div class="alert alert-secondary"><strong>Mar 15:</strong> Reminder: eTutorial session will be held on Thursday at 8 PM.</div>
+                                    </div>
+                                    <div class="tab-pane fade" id="c3-contents">
+                                        <h5>Course Material</h5>
+                                        <ul class="list-group">
+                                            <li class="list-group-item d-flex justify-content-between align-items-center">Topic 1: Cyber Security Basics <a href="#" class="btn btn-sm btn-primary">Download PDF</a></li>
+                                            <li class="list-group-item d-flex justify-content-between align-items-center">Topic 2: Cryptography <a href="#" class="btn btn-sm btn-primary">Download PDF</a></li>
+                                            <li class="list-group-item d-flex justify-content-between align-items-center">Topic 3: Network Security <a href="#" class="btn btn-sm btn-primary">Download PDF</a></li>
+                                        </ul>
+                                    </div>
+                                    <div class="tab-pane fade" id="c3-assessment">
+                                        <h5>Grade Breakdown</h5>
+                                        <ul>
+                                            <li><strong>Lab Assignments (30%):</strong> Continuous Assessment</li>
+                                            <li><strong>Midterm (30%):</strong> Week 7</li>
+                                            <li><strong>Final Exam (40%):</strong> Exam Week</li>
+                                        </ul>
+                                    </div>
+                                    <div class="tab-pane fade" id="c3-forum">
+                                        <h5>Discussion Board</h5>
+                                        <p>No new topics. <a href="#">Start a new discussion</a>.</p>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        
+                    </div>
+                </div>
+            </div>
+        </main>
+        </section>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/qrcodejs/1.0.0/qrcode.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/js/bootstrap.bundle.min.js" integrity="sha384-MrcW6ZMFYlzcLA8Nl+NtUVF0sA7MsXsP1UyJoMp4YLEuNSfAP+JcXn/tWtIaxVXM" crossorigin="anonymous"></script>
+    <script src="./js/course.js"></script>
+</body>
+</html>

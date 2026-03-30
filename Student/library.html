@@ -1,0 +1,272 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-EVSTQN3/azprG1Anm3QDgpJLIm9Nao0Yz1ztcQTwFspd3yD65VohhpuuCOmLASjC" crossorigin="anonymous">
+
+    <link rel="stylesheet" href="./css/library.css">
+
+    <link rel="icon" type="image/x-icon" href="./picture/icon.png">
+
+    <link href='https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css' rel='stylesheet'>
+    
+    <title>CBIT4103 | Library</title>
+</head>
+<body>
+    <section id="sidebar" >
+        <a href="./dashboard.html" class="brand"><img src="./picture/logo.png"></a>
+        <ul class="side-menu">
+            <li>
+                <a href="./dashboard.html">
+                    <i class='bx bx-tachometer icon'></i>
+                    Dashboard
+                </a>
+            </li>
+
+            <li class="divider" data-text="My Academic">My Academic</li>
+            
+            <li>
+                <a href="./courses.html">
+                    <i class="bx bx-book icon"></i>
+                    My Courses
+                </a>
+            </li>
+
+            <li><a href="./schedule.html">
+                    <i class="bx bx-book icon"></i>
+                    Schedule
+                </a>
+            </li>
+
+            <li><a href="./assignment.html">
+                <i class="bx bx-book icon"></i>
+                Assignments
+            </a>
+            </li>
+
+            <li class="divider" data-text="Resources">Resources</li>
+
+            <li><a href="./library.html" class="active">
+                <i class="bx bx-book icon"></i>
+                Library
+             </a>
+            </li>
+
+            <li><a href="./financial.html">
+                <i class="bx bx-book icon"></i>
+                Financial
+             </a>
+            </li>
+
+            <li class="divider" data-text="Community">Community</li>
+
+
+            <li>
+                <a href="./helpdesk.html">
+                    <i class='bx bx-buildings icon'></i>
+                    Helpdesk/FAQ
+                </a>
+            </li>
+        </ul>
+    </section>
+    <section id="content">
+        <nav>
+            <i class='bx bx-menu-alt-left toggle-sidebar'></i>
+            <div class="right-section">
+                <div class="profile">
+                    <img src="./picture/usericon.png" >
+                    <ul class="profile-link">
+                        <li><a href="registration/register.html"><i class='bx bx-user'></i></i>My Profile</a></li>
+                        <li><a href="../main.html"><i class='bx bxs-door-open'></i></i>Logout</a></li>
+                    </ul>
+                </div>
+            </div>
+        </nav>
+
+        <main class="container py-4">
+            
+            <div class="d-flex flex-column flex-md-row justify-content-between align-items-center mb-4">
+                <h1 class="mb-3 mb-md-0">Library</h1>
+                
+                <div class="input-group" style="max-width: 350px;">
+                    <input type="text" id="searchInput" class="form-control" placeholder="Search books or courses..." aria-label="Search">
+                    <button class="btn btn-primary" type="button">
+                        <i class='bx bx-search'></i>
+                    </button>
+                </div>
+            </div>
+        
+            <div class="row row-cols-1 row-cols-md-2 row-cols-xl-3 g-4" id="bookGrid">
+                
+                <div class="col book-card">
+                    <div class="card h-100 shadow-sm border-0 bg-white" style="overflow: hidden;">
+                        <div class="bg-light p-4 d-flex justify-content-center align-items-center" style="height: 220px;">
+                            <img src="./picture/python.png" class="img-fluid rounded shadow-sm" alt="Python Programming Cover" style="max-height: 100%; object-fit: contain;">
+                        </div>
+                        <div class="card-body d-flex flex-column p-4">
+                            <span class="badge bg-primary bg-opacity-10 text-primary mb-2 align-self-start">Programming</span>
+                            <h5 class="card-title fw-bold book-title">Introduction to Python Programming</h5>
+                            <p class="card-text text-muted small mb-4">This course covers all the essential Python skills taught in standard beginner classes.</p>
+                            <div class="mt-auto">
+                                <a href="https://assets.openstax.org/oscms-prodcms/media/documents/Introduction_to_Python_Programming_-_WEB.pdf" target="_blank" rel="noopener noreferrer" class="btn btn-outline-primary w-100">
+                                    <i class='bx bxs-file-pdf me-2'></i>Read PDF
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col book-card">
+                    <div class="card h-100 shadow-sm border-0 bg-white" style="overflow: hidden;">
+                        <div class="bg-light p-4 d-flex justify-content-center align-items-center" style="height: 220px;">
+                            <img src="./picture/pythonda.png" class="img-fluid rounded shadow-sm" alt="Data Analysis Cover" style="max-height: 100%; object-fit: contain;">
+                        </div>
+                        <div class="card-body d-flex flex-column p-4">
+                            <span class="badge bg-success bg-opacity-10 text-success mb-2 align-self-start">Data Science</span>
+                            <h5 class="card-title fw-bold book-title">Data Analysis with Python</h5>
+                            <p class="card-text text-muted small mb-4">Learn how to analyze and visualize data using Pandas, NumPy, and Matplotlib.</p>
+                            <div class="mt-auto">
+                                <a href="https://www.lkhibra.ma/books/Python-for-Data-Analysis.pdf" target="_blank" rel="noopener noreferrer" class="btn btn-outline-primary w-100">
+                                    <i class='bx bxs-file-pdf me-2'></i>Read PDF
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col book-card">
+                    <div class="card h-100 shadow-sm border-0 bg-white" style="overflow: hidden;">
+                        <div class="bg-light p-4 d-flex justify-content-center align-items-center" style="height: 220px;">
+                            <img src="./picture/Django.png" class="img-fluid rounded shadow-sm" alt="Django Cover" style="max-height: 100%; object-fit: contain;">
+                        </div>
+                        <div class="card-body d-flex flex-column p-4">
+                            <span class="badge bg-warning bg-opacity-10 text-warning mb-2 align-self-start">Web Dev</span>
+                            <h5 class="card-title fw-bold book-title">Web Development with Django</h5>
+                            <p class="card-text text-muted small mb-4">A complete guide to building robust web applications using the Django framework.</p>
+                            <div class="mt-auto">
+                                <a href="https://theswissbay.ch/pdf/Gentoomen%20Library/The%20Actually%20Useful%20Programming%20Library/Django/Python%20Web%20Development%20with%20Django%20-%20Forcier%2C%20Bissex%2C%20Chun%20-%20Addison-Wesley%20%282009%29/Python%20Web%20Development%20with%20Django%20-%20Forcier%2C%20Bissex%2C%20Chun%20-%20Addison-Wesley%20%282009%29.pdf" target="_blank" rel="noopener noreferrer" class="btn btn-outline-primary w-100">
+                                    <i class='bx bxs-file-pdf me-2'></i>Read PDF
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col book-card">
+                    <div class="card h-100 shadow-sm border-0 bg-white" style="overflow: hidden;">
+                        <div class="bg-light p-4 d-flex justify-content-center align-items-center" style="height: 220px;">
+                            <img src="./picture/ml.png" class="img-fluid rounded shadow-sm" alt="Machine Learning Cover" style="max-height: 100%; object-fit: contain;">
+                        </div>
+                        <div class="card-body d-flex flex-column p-4">
+                            <span class="badge bg-danger bg-opacity-10 text-danger mb-2 align-self-start">AI / ML</span>
+                            <h5 class="card-title fw-bold book-title">Machine Learning Basics</h5>
+                            <p class="card-text text-muted small mb-4">An introduction to artificial intelligence, neural networks, and machine learning models.</p>
+                            <div class="mt-auto">
+                                <a href="https://python-course.eu/books/bernd_klein_python_and_machine_learning_a4.pdf" target="_blank" rel="noopener noreferrer" class="btn btn-outline-primary w-100">
+                                    <i class='bx bxs-file-pdf me-2'></i>Read PDF
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col book-card">
+                    <div class="card h-100 shadow-sm border-0 bg-white" style="overflow: hidden;">
+                        <div class="bg-light p-4 d-flex justify-content-center align-items-center" style="height: 220px;">
+                            <img src="./picture/js.png" class="img-fluid rounded shadow-sm" alt="JavaScript Cover" style="max-height: 100%; object-fit: contain;">
+                        </div>
+                        <div class="card-body d-flex flex-column p-4">
+                            <span class="badge bg-warning bg-opacity-10 text-warning mb-2 align-self-start">Web Dev</span>
+                            <h5 class="card-title fw-bold book-title">Modern JavaScript</h5>
+                            <p class="card-text text-muted small mb-4">Master modern JavaScript (ES6+), DOM manipulation, and asynchronous programming.</p>
+                            <div class="mt-auto">
+                                <a href="https://pepa.holla.cz/wp-content/uploads/2016/08/Modern-JavaScript.pdf" target="_blank" rel="noopener noreferrer" class="btn btn-outline-primary w-100">
+                                    <i class='bx bxs-file-pdf me-2'></i>Read PDF
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col book-card">
+                    <div class="card h-100 shadow-sm border-0 bg-white" style="overflow: hidden;">
+                        <div class="bg-light p-4 d-flex justify-content-center align-items-center" style="height: 220px;">
+                            <img src="./picture/sql.png" class="img-fluid rounded shadow-sm" alt="SQL Cover" style="max-height: 100%; object-fit: contain;">
+                        </div>
+                        <div class="card-body d-flex flex-column p-4">
+                            <span class="badge bg-info bg-opacity-10 text-info mb-2 align-self-start">Database</span>
+                            <h5 class="card-title fw-bold book-title">Structured Query Language</h5>
+                            <p class="card-text text-muted small mb-4">Learn how to design databases, write queries, and manage relational data systems.</p>
+                            <div class="mt-auto">
+                                <a href="https://cdncontribute.geeksforgeeks.org/wp-content/uploads/SQL-Manual.pdf" target="_blank" rel="noopener noreferrer" class="btn btn-outline-primary w-100">
+                                    <i class='bx bxs-file-pdf me-2'></i>Read PDF
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col book-card">
+                    <div class="card h-100 shadow-sm border-0 bg-white" style="overflow: hidden;">
+                        <div class="bg-light p-4 d-flex justify-content-center align-items-center" style="height: 220px;">
+                            <img src="./picture/network.png" class="img-fluid rounded shadow-sm" alt="Security Cover" style="max-height: 100%; object-fit: contain;">
+                        </div>
+                        <div class="card-body d-flex flex-column p-4">
+                            <span class="badge bg-dark bg-opacity-10 text-dark mb-2 align-self-start">Cyber Security</span>
+                            <h5 class="card-title fw-bold book-title">Network Security Essentials</h5>
+                            <p class="card-text text-muted small mb-4">Understand cryptography, firewalls, and how to secure modern computer networks.</p>
+                            <div class="mt-auto">
+                                <a href="https://www.emgywomenscollege.ac.in/templateEditor/kcfinder/upload/files/Network-security-essentials.pdf" target="_blank" rel="noopener noreferrer" class="btn btn-outline-primary w-100">
+                                    <i class='bx bxs-file-pdf me-2'></i>Read PDF
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col book-card">
+                    <div class="card h-100 shadow-sm border-0 bg-white" style="overflow: hidden;">
+                        <div class="bg-light p-4 d-flex justify-content-center align-items-center" style="height: 220px;">
+                            <img src="./picture/flutter.png" class="img-fluid rounded shadow-sm" alt="Mobile Dev Cover" style="max-height: 100%; object-fit: contain;">
+                        </div>
+                        <div class="card-body d-flex flex-column p-4">
+                            <span class="badge bg-primary bg-opacity-10 text-primary mb-2 align-self-start">Mobile Dev</span>
+                            <h5 class="card-title fw-bold book-title">Beginning Flutter</h5>
+                            <p class="card-text text-muted small mb-4">Build beautiful, natively compiled cross-platform applications from a single codebase.</p>
+                            <div class="mt-auto">
+                                <a href="https://digilib.stekom.ac.id/assets/dokumen/ebook/feb_3872ce7467cbdc7beedfcdc12b2b607b0ba36429_1649057575.pdf" target="_blank" rel="noopener noreferrer" class="btn btn-outline-primary w-100">
+                                    <i class='bx bxs-file-pdf me-2'></i>Read PDF
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col book-card">
+                    <div class="card h-100 shadow-sm border-0 bg-white" style="overflow: hidden;">
+                        <div class="bg-light p-4 d-flex justify-content-center align-items-center" style="height: 220px;">
+                            <img src="./picture/cloud.png" class="img-fluid rounded shadow-sm" alt="Cloud Cover" style="max-height: 100%; object-fit: contain;">
+                        </div>
+                        <div class="card-body d-flex flex-column p-4">
+                            <span class="badge bg-secondary bg-opacity-10 text-secondary mb-2 align-self-start">Cloud Computing</span>
+                            <h5 class="card-title fw-bold book-title">AWS Fundamentals</h5>
+                            <p class="card-text text-muted small mb-4">Get started with Amazon Web Services, cloud architecture, and deployment strategies.</p>
+                            <div class="mt-auto">
+                                <a href="https://content.awsfundamentals.com/awsfundamentals_introduction.pdf" target="_blank" rel="noopener noreferrer" class="btn btn-outline-primary w-100">
+                                    <i class='bx bxs-file-pdf me-2'></i>Read PDF
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </main>
+    </section>
+    
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/qrcodejs/1.0.0/qrcode.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/js/bootstrap.bundle.min.js" integrity="sha384-MrcW6ZMFYlzcLA8Nl+NtUVF0sA7MsXsP1UyJoMp4YLEuNSfAP+JcXn/tWtIaxVXM" crossorigin="anonymous"></script>
+    <script src="./js/library.js"></script>
+</body>
+</html>

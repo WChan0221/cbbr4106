@@ -1,0 +1,185 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-EVSTQN3/azprG1Anm3QDgpJLIm9Nao0Yz1ztcQTwFspd3yD65VohhpuuCOmLASjC" crossorigin="anonymous">
+
+    <link rel="stylesheet" href="./css/a&r.css">
+    <link rel="icon" type="image/x-icon" href="./picture/icon.png">
+
+    <link href='https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css' rel='stylesheet'>
+    
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+
+    <title>CBIT4103 | Analytics & Reports</title>
+</head>
+<body>
+    <section id="sidebar">
+        <a href="./dashboard.html" class="brand"><img src="./picture/logo.png" alt="Logo"></a>
+        <ul class="side-menu">
+            <li>
+                <a href="./dashboard.html">
+                    <i class='bx bx-tachometer icon'></i>
+                    Dashboard
+                </a>
+            </li>
+            <li>
+                <a href="./usermanage.html">
+                    <i class="bx bx-user icon"></i>
+                    User Management
+                </a>
+            </li>
+            <li>
+                <a href="./coursemanage.html">
+                    <i class="bx bx-book icon"></i>
+                    Course Management
+                </a>
+            </li>
+            <li>
+                <a href="./cms.html">
+                    <i class="bx bx-layout icon"></i>
+                    CMS Management
+                </a>
+            </li>
+            <li>
+                <a href="./a&r.html" class="active">
+                    <i class="bx bx-bar-chart-alt-2 icon"></i>
+                    Analytics & Reports
+                </a>
+            </li>
+        </ul>
+    </section>
+    <section id="content">
+        <nav>
+            <i class='bx bx-menu-alt-left toggle-sidebar'></i>
+            <div class="right-section">
+                <div class="profile">
+                    <img src="./picture/usericon.png" alt="Profile">
+                    <ul class="profile-link">
+                        <li><a href="registration/register.html"><i class='bx bx-user'></i>My Profile</a></li>
+                        <li><a href="../main.html"><i class='bx bxs-door-open'></i>Logout</a></li>
+                    </ul>
+                </div>
+            </div>
+        </nav>
+        <main>
+            <div class="d-flex justify-content-between align-items-center mb-4">
+                <h1 class="title m-0">Analytics & Reports</h1>
+                <button class="btn-export"><i class='bx bx-download'></i> Export Report</button>
+            </div>
+
+            <div class="row g-4 mb-4">
+                <div class="col-md-3">
+                    <div class="dashboard-card kpi-card">
+                        <div class="icon-box bg-primary-light text-primary">
+                            <i class='bx bx-group'></i>
+                        </div>
+                        <div class="kpi-info">
+                            <h3>1,204</h3>
+                            <p>Total Users</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-3">
+                    <div class="dashboard-card kpi-card">
+                        <div class="icon-box bg-orange-light text-orange">
+                            <i class='bx bx-book-open'></i>
+                        </div>
+                        <div class="kpi-info">
+                            <h3>42</h3>
+                            <p>Active Courses</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-3">
+                    <div class="dashboard-card kpi-card">
+                        <div class="icon-box bg-blue-light text-blue">
+                            <i class='bx bx-check-shield'></i>
+                        </div>
+                        <div class="kpi-info">
+                            <h3>85%</h3>
+                            <p>Completion Rate</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-3">
+                    <div class="dashboard-card kpi-card">
+                        <div class="icon-box bg-red-light text-red">
+                            <i class='bx bx-time'></i>
+                        </div>
+                        <div class="kpi-info">
+                            <h3>12m</h3>
+                            <p>Avg. Session Time</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="row g-4 mb-4">
+                <div class="col-md-8">
+                    <div class="dashboard-card h-100">
+                        <h4 class="mb-4">Monthly User Growth</h4>
+                        <div class="chart-container-line">
+                            <canvas id="growthChart"></canvas>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-4">
+                    <div class="dashboard-card h-100">
+                        <h4 class="mb-4">Course Categories</h4>
+                        <div class="chart-container-doughnut">
+                            <canvas id="categoryChart"></canvas>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="dashboard-card">
+                <h4 class="mb-4">Recent Course Completions</h4>
+                <div class="table-responsive">
+                    <table class="table custom-table">
+                        <thead>
+                            <tr>
+                                <th>Student Name</th>
+                                <th>Course Title</th>
+                                <th>Score</th>
+                                <th>Date Completed</th>
+                                <th>Status</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td><img src="./picture/usericon.png" class="table-avatar"> Alex Johnson</td>
+                                <td>Introduction to Web Dev</td>
+                                <td>92%</td>
+                                <td>Oct 24, 2023</td>
+                                <td><span class="badge-status status-completed">Completed</span></td>
+                            </tr>
+                            <tr>
+                                <td><img src="./picture/usericon.png" class="table-avatar"> Sarah Smith</td>
+                                <td>Advanced Database Design</td>
+                                <td>88%</td>
+                                <td>Oct 23, 2023</td>
+                                <td><span class="badge-status status-completed">Completed</span></td>
+                            </tr>
+                            <tr>
+                                <td><img src="./picture/usericon.png" class="table-avatar"> Michael Lee</td>
+                                <td>UI/UX Fundamentals</td>
+                                <td>--</td>
+                                <td>--</td>
+                                <td><span class="badge-status status-progress">In Progress</span></td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+
+        </main>
+        </section>
+
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/qrcodejs/1.0.0/qrcode.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/js/bootstrap.bundle.min.js" integrity="sha384-MrcW6ZMFYlzcLA8Nl+NtUVF0sA7MsXsP1UyJoMp4YLEuNSfAP+JcXn/tWtIaxVXM" crossorigin="anonymous"></script>
+    <script src="./js/a&r.js"></script>
+</body>
+</html>
